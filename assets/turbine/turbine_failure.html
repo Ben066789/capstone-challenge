@@ -42,23 +42,12 @@
 
         <!-- MOVED CONSOLE HERE -->
         <div class="console">
-          <div><strong>Linked List Nodes Drag to Rearrange:</strong></div>
-
-          <div id="queue" class="queue"></div>
-
-          <div class="status-line" id="statusLine">
-            System waiting for linked list diagnostics...
-          </div>
-
-          <div class="diagnostic-log" id="diagnosticLog">
-            Console ready.
-          </div>
 
           <div class="btn-row">
             <button id="shuffleBtn" class="ctrl alt" type="button">
               Scramble Nodes
             </button>
-
+            <textarea id="code" class="io" spellcheck="false"></textarea>
             <button id="resetBtn" class="ctrl alt" type="button">
               Reset
             </button>
@@ -75,7 +64,15 @@
         <div class="loop-viz">
           <div class="ring-canvas" id="ring"></div>
         </div>
-        <textarea id="code" class="io" spellcheck="false"></textarea>
+          <div><strong>Linked List Nodes Drag to Rearrange:</strong></div>
+          <div id="queue" class="queue"></div>
+          <div class="status-line" id="statusLine">
+            System waiting for linked list diagnostics...
+          </div>
+
+          <div class="diagnostic-log" id="diagnosticLog">
+            Console ready.
+          </div>
       </section>
     </main>
   </div>
